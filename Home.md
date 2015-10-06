@@ -1,6 +1,7 @@
 # Welcome to the dragonspast wiki!
 ## What is it?
 https://en.wikipedia.org/wiki/White_Bear_and_Red_Moon
+https://boardgamegeek.com/boardgame/1720/dragon-pass
 ## Why
 Retro tabletop gamers who played in the 80s will understand.
 ## Status
