@@ -1,0 +1,1 @@
+![Original Rulebook Cover](https://cf.geekdo-images.com/images/pic1104506_lg.jpg)
